@@ -1,0 +1,12 @@
+Hey, So this is one of the games I am volunteerily working on right now.
+Its Mortalis Game an Estonian Company.
+
+This is the Level Prototype we are currently working on.
+The design and layout is shown in the images.
+
+The main point of this level prototype was to determine the paths a player has to walk around.
+And the amount of time it takes to finish the whole environment when all the quest and resources are provided.
+Apparently right now combat is being worked on. Quest and resources are there for testing. (Takes around 10min to go from one end to other end of the map with quests)
+if its a new player it takes around 15-20min.
+
+Ideal goal is to make it 30min for new players.
